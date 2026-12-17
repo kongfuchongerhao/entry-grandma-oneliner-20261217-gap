@@ -14,8 +14,9 @@ the router lets the classic marriage question arrive as the
 punchline, aimed at the one "grandson" who can never answer.
 
 Output contract: write the single line to entry.txt under
-MAKEFUN_OUTPUT_DIR (default /output), UTF-8, 1..140 chars,
-and echo it to stdout for a local smoke check.
+MAKEFUN_OUTPUT_DIR (default /output), UTF-8, 1..120 chars
+(the competition gate), and echo it to stdout for a local
+smoke check. The approved line is 117 chars, inside the gate.
 """
 
 import os
@@ -28,7 +29,7 @@ LINE = (
     "he visits daily, never eats, and she still asks "
     "when he will marry."
 )
-MAX_CHARS = 140
+MAX_CHARS = 120  # competition gate; approved line is 117
 
 
 def check(line):
